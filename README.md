@@ -1,5 +1,3 @@
-That's a great idea\! Here is the complete README in a ready-to-paste markdown format.
-
 -----
 
 # 🚀 Rock Paper Scissors Lizard Spock 🖖
