@@ -1,30 +1,22 @@
-# React + TypeScript + Vite
+Rock, Paper, Scissors, Lizard, Spock
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive version of the classic Rock, Paper, Scissors, Lizard, Spock game, built with React, TypeScript, and TailwindCSS.
+Challenge the computer and see who wins each round!
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Full gameplay for Rock, Paper, Scissors, Lizard, Spock.
 
-## Expanding the ESLint configuration
+Modern, responsive UI powered by TailwindCSS.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+Built with React and TypeScript for scalable and type-safe code.
 
-- Configure the top-level `parserOptions` property like this:
+Powered by Vite for fast development with hot module replacement.
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
-```
+Screenshots
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+(Add screenshots of your game here if desired)
+
+Installation & Running
+
+Clone the repository:
